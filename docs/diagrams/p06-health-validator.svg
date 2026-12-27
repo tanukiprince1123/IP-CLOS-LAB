@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 740" width="800" height="740" role="img" aria-labelledby="title desc">
+<title id="title">Network Health Validator</title><desc id="desc">期待値YAMLとDocker、FRR、Linuxから収集した情報を照合し、依存未評価とERRORを区別する。</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#526880"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1754a6"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#146149"/></marker><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#623ca2"/></marker></defs>
+<rect x="0" y="0" width="800" height="740" rx="18" fill="#f1f5fb"/>
+<rect x="0" y="0" width="800" height="123" rx="18" fill="#14284c"/>
+<rect x="0" y="106" width="800" height="17" rx="0" fill="#14284c"/>
+<text x="26" y="27" fill="#adcfff" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="start">RESILIENT FABRIC LAB   /   P06</text>
+<text x="26" y="69" fill="#ffffff" font-family="system-ui, sans-serif" font-size="34" font-weight="700" text-anchor="start">Network Health Validator</text>
+<text x="26" y="100" fill="#dceaff" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">Python CLI  /  ネットワーク設定を変更せず取得・解析・判定</text>
+<rect x="25" y="155" width="358" height="64" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="34" y="165" width="4" height="44" rx="2" fill="#1754a6"/>
+<text x="204.0" y="181" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">expected-state.yml</text>
+<text x="204.0" y="204" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">型・参照を検証</text>
+<rect x="417" y="155" width="358" height="64" rx="12" fill="#17666b"/>
+<rect x="426" y="165" width="4" height="44" rx="2" fill="#ffffff"/>
+<text x="596.0" y="181" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Collector</text>
+<text x="596.0" y="204" fill="#edf5ff" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Docker · FRR / Linux JSON · Ping</text>
+<line x1="204" y1="219" x2="204" y2="259" stroke="#526880" stroke-width="2.7" marker-end="url(#a)"/>
+<line x1="596" y1="219" x2="596" y2="259" stroke="#526880" stroke-width="2.7" marker-end="url(#a)"/>
+<rect x="25" y="259" width="358" height="64" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="34" y="269" width="4" height="44" rx="2" fill="#1754a6"/>
+<text x="204.0" y="285" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">入力検証</text>
+<text x="204.0" y="308" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">期待値スキーマ・参照整合性</text>
+<rect x="417" y="259" width="358" height="64" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="426" y="269" width="4" height="44" rx="2" fill="#1754a6"/>
+<text x="596.0" y="285" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">解析・正規化</text>
+<text x="596.0" y="308" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">AF・経路・FDB・観測値</text>
+<line x1="204" y1="323" x2="307" y2="371" stroke="#526880" stroke-width="2.7" marker-end="url(#a)"/>
+<line x1="596" y1="323" x2="493" y2="371" stroke="#526880" stroke-width="2.7" marker-end="url(#a)"/>
+<rect x="235" y="372" width="330" height="72" rx="12" fill="#1754a6"/>
+<rect x="244" y="382" width="4" height="52" rx="2" fill="#ffffff"/>
+<text x="400.0" y="398" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Validator · HC01〜12</text>
+<text x="400.0" y="421" fill="#edf5ff" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">期待値と実測の比較</text>
+<line x1="400" y1="444" x2="400" y2="477" stroke="#526880" stroke-width="2.7" marker-end="url(#a)"/>
+<rect x="25" y="478" width="750" height="156" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="41" y="507" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">総合判定と結果出力</text>
+<text x="43" y="534" fill="#172b46" font-family="system-ui, sans-serif" font-size="22" font-weight="700" text-anchor="start">ERROR (2)   &gt;   FAIL (1)   &gt;   WARN (1)   &gt;   PASS (0)</text>
+<text x="43" y="572" fill="#445875" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">stdoutで結果を表示   /   --json-outで結果をJSONに保存</text>
+<text x="43" y="602" fill="#445875" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">従属未評価は理由付き status: null   /   必須未評価を総合PASSにしない</text>
+<text x="26" y="676" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">取得・解析不能 → ERROR  /  既知停止 → 従属項目は理由付き未評価</text>
+<text x="26" y="704" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">P06・P08のIT14実測  /  4ケース合格、各異常後に全HC復元</text>
+</svg>

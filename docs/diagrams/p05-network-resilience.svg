@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 719" width="800" height="719" role="img" aria-labelledby="title desc">
+<title id="title">Network Resilience</title><desc id="desc">正常、F01停止、復元のFabric。停止時もspine1とleaf2のセッションは維持する。</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#526880"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1754a6"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#146149"/></marker><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#623ca2"/></marker></defs>
+<rect x="0" y="0" width="800" height="719" rx="18" fill="#f1f5fb"/>
+<rect x="0" y="0" width="800" height="123" rx="18" fill="#14284c"/>
+<rect x="0" y="106" width="800" height="17" rx="0" fill="#14284c"/>
+<text x="26" y="27" fill="#adcfff" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="start">RESILIENT FABRIC LAB   /   P05</text>
+<text x="26" y="69" fill="#ffffff" font-family="system-ui, sans-serif" font-size="34" font-weight="700" text-anchor="start">Network Resilience</text>
+<text x="26" y="100" fill="#dceaff" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">F01のみ停止・復元  /  P05の中間実測</text>
+<rect x="25" y="151" width="244" height="305" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="41" y="180" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">01  正常</text>
+<line x1="86" y1="253" x2="86" y2="325" stroke="#526880" stroke-width="2.7"/>
+<line x1="86" y1="253" x2="207" y2="325" stroke="#526880" stroke-width="2.7"/>
+<line x1="207" y1="253" x2="86" y2="325" stroke="#526880" stroke-width="2.7"/>
+<line x1="207" y1="253" x2="207" y2="325" stroke="#526880" stroke-width="2.7"/>
+<rect x="40" y="208" width="92" height="45" rx="12" fill="#14284c"/>
+<rect x="49" y="218" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="86.0" y="236.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">spine1</text>
+<rect x="40" y="325" width="92" height="45" rx="12" fill="#1754a6"/>
+<rect x="49" y="335" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="86.0" y="353.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf1</text>
+<rect x="161" y="208" width="92" height="45" rx="12" fill="#14284c"/>
+<rect x="170" y="218" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="207.0" y="236.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">spine2</text>
+<rect x="161" y="325" width="92" height="45" rx="12" fill="#1754a6"/>
+<rect x="170" y="335" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="207.0" y="353.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf2</text>
+<text x="147" y="406" fill="#172b46" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">BGP 4  /  ECMP 各2</text>
+<text x="147" y="433" fill="#445875" font-family="system-ui, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Fabric 4リンク</text>
+<rect x="278" y="151" width="244" height="305" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="294" y="180" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">02  F01停止</text>
+<line x1="339" y1="253" x2="339" y2="325" stroke="#a3283b" stroke-width="2.7" stroke-dasharray="7 5"/>
+<line x1="339" y1="253" x2="460" y2="325" stroke="#526880" stroke-width="2.7"/>
+<line x1="460" y1="253" x2="339" y2="325" stroke="#146149" stroke-width="2.7"/>
+<line x1="460" y1="253" x2="460" y2="325" stroke="#146149" stroke-width="2.7"/>
+<text x="339" y="301" fill="#a3283b" font-family="system-ui, sans-serif" font-size="26" font-weight="700" text-anchor="middle">×</text>
+<rect x="293" y="208" width="92" height="45" rx="12" fill="#14284c"/>
+<rect x="302" y="218" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="339.0" y="236.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">spine1</text>
+<rect x="293" y="325" width="92" height="45" rx="12" fill="#1754a6"/>
+<rect x="302" y="335" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="339.0" y="353.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf1</text>
+<rect x="414" y="208" width="92" height="45" rx="12" fill="#14284c"/>
+<rect x="423" y="218" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="460.0" y="236.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">spine2</text>
+<rect x="414" y="325" width="92" height="45" rx="12" fill="#1754a6"/>
+<rect x="423" y="335" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="460.0" y="353.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf2</text>
+<text x="400" y="406" fill="#172b46" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">BGP 3  /  ECMP 各1</text>
+<text x="400" y="433" fill="#a3283b" font-family="system-ui, sans-serif" font-size="16" font-weight="600" text-anchor="middle">F01停止 / spine2経由</text>
+<rect x="531" y="151" width="244" height="305" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="547" y="180" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">03  復元</text>
+<line x1="592" y1="253" x2="592" y2="325" stroke="#526880" stroke-width="2.7"/>
+<line x1="592" y1="253" x2="713" y2="325" stroke="#526880" stroke-width="2.7"/>
+<line x1="713" y1="253" x2="592" y2="325" stroke="#526880" stroke-width="2.7"/>
+<line x1="713" y1="253" x2="713" y2="325" stroke="#526880" stroke-width="2.7"/>
+<rect x="546" y="208" width="92" height="45" rx="12" fill="#14284c"/>
+<rect x="555" y="218" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="592.0" y="236.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">spine1</text>
+<rect x="546" y="325" width="92" height="45" rx="12" fill="#1754a6"/>
+<rect x="555" y="335" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="592.0" y="353.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf1</text>
+<rect x="667" y="208" width="92" height="45" rx="12" fill="#14284c"/>
+<rect x="676" y="218" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="713.0" y="236.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">spine2</text>
+<rect x="667" y="325" width="92" height="45" rx="12" fill="#1754a6"/>
+<rect x="676" y="335" width="4" height="25" rx="2" fill="#ffffff"/>
+<text x="713.0" y="353.5" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf2</text>
+<text x="653" y="406" fill="#172b46" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">BGP 4  /  ECMP 各2</text>
+<text x="653" y="433" fill="#445875" font-family="system-ui, sans-serif" font-size="16" font-weight="600" text-anchor="middle">Fabric 4リンク</text>
+<rect x="25" y="480" width="750" height="183" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="41" y="509" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">実測の範囲と保留</text>
+<text x="43" y="541" fill="#172b46" font-family="system-ui, sans-serif" font-size="20" font-weight="700" text-anchor="start">S01 有効 1/3（S01-01）   S02 有効 0/3</text>
+<text x="43" y="577" fill="#172b46" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">spine1単独停止・復旧：設計上の想定。WSL時計異常：原因未特定</text>
+<text x="43" y="613" fill="#146149" font-family="system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="start">F01停止時も spine1 ↔ leaf2 は稼働。緑線はspine2経由の残存経路。</text>
+<text x="26" y="692" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">P05観測器はmain未統合。P08 IT14のF01停止は性能試行の集計外。</text>
+</svg>

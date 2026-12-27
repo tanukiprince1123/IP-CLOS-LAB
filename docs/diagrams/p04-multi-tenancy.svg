@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 821" width="800" height="821" role="img" aria-labelledby="title desc">
+<title id="title">Multi-Tenant Fabric</title><desc id="desc">Tenant AとTenant B、Leaf別のRD、Tenant別のRT、分離試験の観測を示す。</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#526880"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1754a6"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#146149"/></marker><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#623ca2"/></marker></defs>
+<rect x="0" y="0" width="800" height="821" rx="18" fill="#f1f5fb"/>
+<rect x="0" y="0" width="800" height="123" rx="18" fill="#14284c"/>
+<rect x="0" y="106" width="800" height="17" rx="0" fill="#14284c"/>
+<text x="26" y="27" fill="#adcfff" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="start">RESILIENT FABRIC LAB   /   P04</text>
+<text x="26" y="69" fill="#ffffff" font-family="system-ui, sans-serif" font-size="34" font-weight="700" text-anchor="start">Multi-Tenant Fabric</text>
+<text x="26" y="100" fill="#dceaff" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">8ノード・8リンク   /   VNIとBridgeが分離境界</text>
+<rect x="103" y="148" width="200" height="60" rx="12" fill="#14284c"/>
+<rect x="112" y="158" width="4" height="40" rx="2" fill="#ffffff"/>
+<text x="203.0" y="174" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">spine1</text>
+<text x="203.0" y="197" fill="#edf5ff" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">AS65000 · 10.255.0.1</text>
+<rect x="497" y="148" width="200" height="60" rx="12" fill="#14284c"/>
+<rect x="506" y="158" width="4" height="40" rx="2" fill="#ffffff"/>
+<text x="597.0" y="174" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">spine2</text>
+<text x="597.0" y="197" fill="#edf5ff" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">AS65000 · 10.255.0.2</text>
+<line x1="163" y1="208" x2="163" y2="298" stroke="#526880" stroke-width="2.7"/>
+<text x="172" y="252" fill="#445875" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="start">F01</text>
+<line x1="243" y1="208" x2="557" y2="298" stroke="#526880" stroke-width="2.7"/>
+<line x1="557" y1="208" x2="243" y2="298" stroke="#526880" stroke-width="2.7"/>
+<line x1="637" y1="208" x2="637" y2="298" stroke="#526880" stroke-width="2.7"/>
+<text x="646" y="252" fill="#445875" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="start">F04</text>
+<rect x="103" y="298" width="200" height="60" rx="12" fill="#1754a6"/>
+<rect x="112" y="308" width="4" height="40" rx="2" fill="#ffffff"/>
+<text x="203.0" y="324" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf1</text>
+<text x="203.0" y="347" fill="#edf5ff" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">AS65001 · 10.255.0.11</text>
+<rect x="497" y="298" width="200" height="60" rx="12" fill="#1754a6"/>
+<rect x="506" y="308" width="4" height="40" rx="2" fill="#ffffff"/>
+<text x="597.0" y="324" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf2</text>
+<text x="597.0" y="347" fill="#edf5ff" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">AS65002 · 10.255.0.12</text>
+<line x1="158" y1="358" x2="111" y2="411" stroke="#526880" stroke-width="2.7"/>
+<rect x="27" y="411" width="168" height="58" rx="12" fill="#146149"/>
+<rect x="36" y="421" width="4" height="38" rx="2" fill="#ffffff"/>
+<text x="111.0" y="437" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">host-a1</text>
+<text x="111.0" y="460" fill="#edf5ff" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Tenant A</text>
+<line x1="248" y1="358" x2="295" y2="411" stroke="#526880" stroke-width="2.7"/>
+<rect x="211" y="411" width="168" height="58" rx="12" fill="#623ca2"/>
+<rect x="220" y="421" width="4" height="38" rx="2" fill="#ffffff"/>
+<text x="295.0" y="437" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">host-b1</text>
+<text x="295.0" y="460" fill="#edf5ff" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Tenant B</text>
+<line x1="552" y1="358" x2="505" y2="411" stroke="#526880" stroke-width="2.7"/>
+<rect x="421" y="411" width="168" height="58" rx="12" fill="#146149"/>
+<rect x="430" y="421" width="4" height="38" rx="2" fill="#ffffff"/>
+<text x="505.0" y="437" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">host-a2</text>
+<text x="505.0" y="460" fill="#edf5ff" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Tenant A</text>
+<line x1="642" y1="358" x2="689" y2="411" stroke="#526880" stroke-width="2.7"/>
+<rect x="605" y="411" width="168" height="58" rx="12" fill="#623ca2"/>
+<rect x="614" y="421" width="4" height="38" rx="2" fill="#ffffff"/>
+<text x="689.0" y="437" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">host-b2</text>
+<text x="689.0" y="460" fill="#edf5ff" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Tenant B</text>
+<rect x="25" y="490" width="365" height="185" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="41" y="519" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">Tenant A   /   VNI 10010</text>
+<rect x="410" y="490" width="365" height="185" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="426" y="519" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">Tenant B   /   VNI 10020</text>
+<text x="41" y="551" fill="#146149" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">eth3 → br10 → vxlan10010</text>
+<text x="41" y="584" fill="#172b46" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">RD  leaf1 10.255.0.11:10</text>
+<text x="41" y="608" fill="#172b46" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">        leaf2 10.255.0.12:10</text>
+<text x="41" y="639" fill="#445875" font-family="system-ui, sans-serif" font-size="17" font-weight="600" text-anchor="start">Import / Export RT  65000:10010</text>
+<text x="426" y="551" fill="#623ca2" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">eth4 → br20 → vxlan10020</text>
+<text x="426" y="584" fill="#172b46" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">RD  leaf1 10.255.0.11:20</text>
+<text x="426" y="608" fill="#172b46" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">        leaf2 10.255.0.12:20</text>
+<text x="426" y="639" fill="#445875" font-family="system-ui, sans-serif" font-size="17" font-weight="600" text-anchor="start">Import / Export RT  65000:10020</text>
+<text x="26" y="712" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">P04実測  /  同一Tenant双方向疎通、ARP 8/8・未知ユニキャスト4/4</text>
+<text x="26" y="740" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">P08再検証  /  ARP 8/8・未知ユニキャスト4/4、正対照成立・異Tenant流入0</text>
+<rect x="25" y="764" width="750" height="36" rx="8" fill="#e3e9f2"/>
+<text x="40" y="787" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="start">未検証   /   交差RTを持つ異常経路の注入・拒否</text>
+</svg>

@@ -1,0 +1,866 @@
+{
+  "routers": {
+    "spine1": {
+      "ipv4": {
+        "peers": {
+          "10.0.0.1": {
+            "state": "Established",
+            "remoteAs": 65001,
+            "pfxRcd": 1
+          },
+          "10.0.0.3": {
+            "state": "Established",
+            "remoteAs": 65002,
+            "pfxRcd": 1
+          }
+        }
+      },
+      "evpn": {
+        "peers": {
+          "10.0.0.1": {
+            "state": "Established",
+            "remoteAs": 65001,
+            "pfxRcd": 4
+          },
+          "10.0.0.3": {
+            "state": "Established",
+            "remoteAs": 65002,
+            "pfxRcd": 4
+          }
+        }
+      },
+      "tcp": "0      0      10.0.0.2:48454 10.0.0.3:179  \n0      0      10.0.0.0:179   10.0.0.1:41978\n"
+    },
+    "spine2": {
+      "ipv4": {
+        "peers": {
+          "10.0.0.5": {
+            "state": "Established",
+            "remoteAs": 65001,
+            "pfxRcd": 1
+          },
+          "10.0.0.7": {
+            "state": "Established",
+            "remoteAs": 65002,
+            "pfxRcd": 1
+          }
+        }
+      },
+      "evpn": {
+        "peers": {
+          "10.0.0.5": {
+            "state": "Established",
+            "remoteAs": 65001,
+            "pfxRcd": 4
+          },
+          "10.0.0.7": {
+            "state": "Established",
+            "remoteAs": 65002,
+            "pfxRcd": 4
+          }
+        }
+      },
+      "tcp": "0      0      10.0.0.6:37726 10.0.0.7:179  \n0      0      10.0.0.4:179   10.0.0.5:52450\n"
+    },
+    "leaf1": {
+      "ipv4": {
+        "peers": {
+          "10.0.0.0": {
+            "state": "Established",
+            "remoteAs": 65000,
+            "pfxRcd": 2
+          },
+          "10.0.0.4": {
+            "state": "Established",
+            "remoteAs": 65000,
+            "pfxRcd": 2
+          }
+        }
+      },
+      "evpn": {
+        "peers": {
+          "10.0.0.0": {
+            "state": "Established",
+            "remoteAs": 65000,
+            "pfxRcd": 4
+          },
+          "10.0.0.4": {
+            "state": "Established",
+            "remoteAs": 65000,
+            "pfxRcd": 4
+          }
+        }
+      },
+      "tcp": "0      0      10.0.0.1:41978 10.0.0.0:179\n0      0      10.0.0.5:52450 10.0.0.4:179\n",
+      "fib": [
+        {
+          "dst": "10.255.0.12",
+          "nhid": 30,
+          "protocol": "bgp",
+          "metric": 20,
+          "flags": [],
+          "nexthops": [
+            {
+              "gateway": "10.0.0.4",
+              "dev": "eth2",
+              "weight": 1,
+              "flags": []
+            },
+            {
+              "gateway": "10.0.0.0",
+              "dev": "eth1",
+              "weight": 1,
+              "flags": []
+            }
+          ]
+        }
+      ],
+      "nh": [
+        {
+          "id": 24,
+          "gateway": "10.0.0.4",
+          "dev": "eth2",
+          "scope": "link",
+          "protocol": "zebra",
+          "flags": []
+        },
+        {
+          "id": 26,
+          "gateway": "10.0.0.0",
+          "dev": "eth1",
+          "scope": "link",
+          "protocol": "zebra",
+          "flags": []
+        },
+        {
+          "id": 30,
+          "group": [
+            {
+              "id": 24
+            },
+            {
+              "id": 26
+            }
+          ],
+          "protocol": "zebra",
+          "flags": []
+        }
+      ],
+      "rd": {
+        "10.255.0.11:2": {},
+        "10.255.0.11:3": {},
+        "10.255.0.11:10": {
+          "[2]:[0]:[48]:[02:00:00:00:00:04]": {},
+          "[3]:[0]:[32]:[10.255.0.11]": {}
+        },
+        "10.255.0.11:20": {
+          "[2]:[0]:[48]:[02:00:00:00:00:03]": {},
+          "[3]:[0]:[32]:[10.255.0.11]": {}
+        },
+        "10.255.0.12:10": {
+          "[2]:[0]:[48]:[02:00:00:00:00:02]": {},
+          "[3]:[0]:[32]:[10.255.0.12]": {}
+        },
+        "10.255.0.12:20": {
+          "[2]:[0]:[48]:[02:00:00:00:00:01]": {},
+          "[3]:[0]:[32]:[10.255.0.12]": {}
+        }
+      },
+      "10010-type2": {
+        "[2]:[0]:[48]:[02:00:00:00:00:02]": {
+          "prefix": "[2]:[0]:[48]:[02:00:00:00:00:02]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "RT:65000:10010 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "RT:65000:10010 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "[2]:[0]:[48]:[02:00:00:00:00:04]": {
+          "prefix": "[2]:[0]:[48]:[02:00:00:00:00:04]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "ET:8 RT:65000:10010"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "numPrefix": 2
+      },
+      "10010-type3": {
+        "[3]:[0]:[32]:[10.255.0.12]": {
+          "prefix": "[3]:[0]:[32]:[10.255.0.12]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "RT:65000:10010 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "RT:65000:10010 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "[3]:[0]:[32]:[10.255.0.11]": {
+          "prefix": "[3]:[0]:[32]:[10.255.0.11]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "ET:8 RT:65000:10010"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "numPrefix": 2
+      },
+      "10010-fdb": [
+        {
+          "mac": "02:00:00:00:00:02",
+          "vlan": 1,
+          "flags": [
+            "extern_learn"
+          ],
+          "master": "br10",
+          "state": ""
+        },
+        {
+          "mac": "02:00:00:00:00:02",
+          "flags": [
+            "extern_learn"
+          ],
+          "master": "br10",
+          "state": ""
+        },
+        {
+          "mac": "02:00:00:00:00:02",
+          "dst": "10.255.0.12",
+          "flags": [
+            "self",
+            "extern_learn"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "dst": "10.255.0.12",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        }
+      ],
+      "10020-type2": {
+        "[2]:[0]:[48]:[02:00:00:00:00:01]": {
+          "prefix": "[2]:[0]:[48]:[02:00:00:00:00:01]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "RT:65000:10020 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "RT:65000:10020 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "[2]:[0]:[48]:[02:00:00:00:00:03]": {
+          "prefix": "[2]:[0]:[48]:[02:00:00:00:00:03]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "ET:8 RT:65000:10020"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "numPrefix": 2
+      },
+      "10020-type3": {
+        "[3]:[0]:[32]:[10.255.0.12]": {
+          "prefix": "[3]:[0]:[32]:[10.255.0.12]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "RT:65000:10020 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "RT:65000:10020 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "[3]:[0]:[32]:[10.255.0.11]": {
+          "prefix": "[3]:[0]:[32]:[10.255.0.11]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "ET:8 RT:65000:10020"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "numPrefix": 2
+      },
+      "10020-fdb": [
+        {
+          "mac": "02:00:00:00:00:01",
+          "vlan": 1,
+          "flags": [
+            "extern_learn"
+          ],
+          "master": "br20",
+          "state": ""
+        },
+        {
+          "mac": "02:00:00:00:00:01",
+          "flags": [
+            "extern_learn"
+          ],
+          "master": "br20",
+          "state": ""
+        },
+        {
+          "mac": "02:00:00:00:00:01",
+          "dst": "10.255.0.12",
+          "flags": [
+            "self",
+            "extern_learn"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "dst": "10.255.0.12",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        }
+      ]
+    },
+    "leaf2": {
+      "ipv4": {
+        "peers": {
+          "10.0.0.2": {
+            "state": "Established",
+            "remoteAs": 65000,
+            "pfxRcd": 2
+          },
+          "10.0.0.6": {
+            "state": "Established",
+            "remoteAs": 65000,
+            "pfxRcd": 2
+          }
+        }
+      },
+      "evpn": {
+        "peers": {
+          "10.0.0.2": {
+            "state": "Established",
+            "remoteAs": 65000,
+            "pfxRcd": 4
+          },
+          "10.0.0.6": {
+            "state": "Established",
+            "remoteAs": 65000,
+            "pfxRcd": 4
+          }
+        }
+      },
+      "tcp": "0      0      10.0.0.7:179 10.0.0.6:37726\n0      0      10.0.0.3:179 10.0.0.2:48454\n",
+      "fib": [
+        {
+          "dst": "10.255.0.11",
+          "nhid": 30,
+          "protocol": "bgp",
+          "metric": 20,
+          "flags": [],
+          "nexthops": [
+            {
+              "gateway": "10.0.0.6",
+              "dev": "eth2",
+              "weight": 1,
+              "flags": []
+            },
+            {
+              "gateway": "10.0.0.2",
+              "dev": "eth1",
+              "weight": 1,
+              "flags": []
+            }
+          ]
+        }
+      ],
+      "nh": [
+        {
+          "id": 24,
+          "gateway": "10.0.0.6",
+          "dev": "eth2",
+          "scope": "link",
+          "protocol": "zebra",
+          "flags": []
+        },
+        {
+          "id": 26,
+          "gateway": "10.0.0.2",
+          "dev": "eth1",
+          "scope": "link",
+          "protocol": "zebra",
+          "flags": []
+        },
+        {
+          "id": 30,
+          "group": [
+            {
+              "id": 24
+            },
+            {
+              "id": 26
+            }
+          ],
+          "protocol": "zebra",
+          "flags": []
+        }
+      ],
+      "rd": {
+        "10.255.0.11:10": {
+          "[2]:[0]:[48]:[02:00:00:00:00:04]": {},
+          "[3]:[0]:[32]:[10.255.0.11]": {}
+        },
+        "10.255.0.11:20": {
+          "[2]:[0]:[48]:[02:00:00:00:00:03]": {},
+          "[3]:[0]:[32]:[10.255.0.11]": {}
+        },
+        "10.255.0.12:2": {},
+        "10.255.0.12:3": {},
+        "10.255.0.12:10": {
+          "[2]:[0]:[48]:[02:00:00:00:00:02]": {},
+          "[3]:[0]:[32]:[10.255.0.12]": {}
+        },
+        "10.255.0.12:20": {
+          "[2]:[0]:[48]:[02:00:00:00:00:01]": {},
+          "[3]:[0]:[32]:[10.255.0.12]": {}
+        }
+      },
+      "10010-type2": {
+        "[2]:[0]:[48]:[02:00:00:00:00:02]": {
+          "prefix": "[2]:[0]:[48]:[02:00:00:00:00:02]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "ET:8 RT:65000:10010"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "[2]:[0]:[48]:[02:00:00:00:00:04]": {
+          "prefix": "[2]:[0]:[48]:[02:00:00:00:00:04]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "RT:65000:10010 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "RT:65000:10010 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "numPrefix": 2
+      },
+      "10010-type3": {
+        "[3]:[0]:[32]:[10.255.0.11]": {
+          "prefix": "[3]:[0]:[32]:[10.255.0.11]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "RT:65000:10010 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "RT:65000:10010 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "[3]:[0]:[32]:[10.255.0.12]": {
+          "prefix": "[3]:[0]:[32]:[10.255.0.12]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "ET:8 RT:65000:10010"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "numPrefix": 2
+      },
+      "10010-fdb": [
+        {
+          "mac": "02:00:00:00:00:04",
+          "vlan": 1,
+          "flags": [
+            "extern_learn"
+          ],
+          "master": "br10",
+          "state": ""
+        },
+        {
+          "mac": "02:00:00:00:00:04",
+          "flags": [
+            "extern_learn"
+          ],
+          "master": "br10",
+          "state": ""
+        },
+        {
+          "mac": "02:00:00:00:00:04",
+          "dst": "10.255.0.11",
+          "flags": [
+            "self",
+            "extern_learn"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "dst": "10.255.0.11",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        }
+      ],
+      "10020-type2": {
+        "[2]:[0]:[48]:[02:00:00:00:00:01]": {
+          "prefix": "[2]:[0]:[48]:[02:00:00:00:00:01]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "ET:8 RT:65000:10020"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "[2]:[0]:[48]:[02:00:00:00:00:03]": {
+          "prefix": "[2]:[0]:[48]:[02:00:00:00:00:03]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "RT:65000:10020 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "valid": true,
+                "routeType": 2,
+                "extendedCommunity": {
+                  "string": "RT:65000:10020 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "numPrefix": 2
+      },
+      "10020-type3": {
+        "[3]:[0]:[32]:[10.255.0.11]": {
+          "prefix": "[3]:[0]:[32]:[10.255.0.11]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "RT:65000:10020 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "RT:65000:10020 ET:8"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.11"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "[3]:[0]:[32]:[10.255.0.12]": {
+          "prefix": "[3]:[0]:[32]:[10.255.0.12]",
+          "paths": [
+            [
+              {
+                "valid": true,
+                "routeType": 3,
+                "extendedCommunity": {
+                  "string": "ET:8 RT:65000:10020"
+                },
+                "nexthops": [
+                  {
+                    "ip": "10.255.0.12"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        "numPrefix": 2
+      },
+      "10020-fdb": [
+        {
+          "mac": "02:00:00:00:00:03",
+          "vlan": 1,
+          "flags": [
+            "extern_learn"
+          ],
+          "master": "br20",
+          "state": ""
+        },
+        {
+          "mac": "02:00:00:00:00:03",
+          "flags": [
+            "extern_learn"
+          ],
+          "master": "br20",
+          "state": ""
+        },
+        {
+          "mac": "02:00:00:00:00:03",
+          "dst": "10.255.0.11",
+          "flags": [
+            "self",
+            "extern_learn"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "dst": "10.255.0.11",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        }
+      ]
+    }
+  },
+  "macs": {
+    "host-a2": "02:00:00:00:00:02",
+    "host-b2": "02:00:00:00:00:01",
+    "host-a1": "02:00:00:00:00:04",
+    "host-b1": "02:00:00:00:00:03"
+  }
+}

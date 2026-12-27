@@ -1,0 +1,65 @@
+name: resilient-fabric-lab
+mgmt:
+  network: resilient-fabric-lab-mgmt
+  ipv4-subnet: 172.20.20.0/24
+  ipv6-subnet: fd00:acf8:1::/64
+topology:
+  defaults:
+    kind: linux
+    image: quay.io/frrouting/frr@sha256:9aeb1c4947207a3d405674c4de06451d8b7e0d00e6f7d1f8e61e7354273efc63
+    image-pull-policy: Never
+    restart-policy: "no"
+    cmd: /bin/sh /p03/setup-network.sh boot
+    binds:
+      - scripts/setup-network.sh:/p03/setup-network.sh:ro
+      - configs/vtysh.conf:/p03/vtysh.conf:ro
+  nodes:
+    spine1:
+      env:
+        P03_NODE: spine1
+      binds:
+        - configs/spine1:/p03/node:ro
+    spine2:
+      env:
+        P03_NODE: spine2
+      binds:
+        - configs/spine2:/p03/node:ro
+    leaf1:
+      env:
+        P03_NODE: leaf1
+      binds:
+        - configs/leaf1:/p03/node:ro
+    leaf2:
+      env:
+        P03_NODE: leaf2
+      binds:
+        - configs/leaf2:/p03/node:ro
+    host-a1:
+      env:
+        P03_NODE: host-a1
+      binds:
+        - configs/hosts/host-a1.conf:/p03/host.conf:ro
+    host-a2:
+      env:
+        P03_NODE: host-a2
+      binds:
+        - configs/hosts/host-a2.conf:/p03/host.conf:ro
+    host-b1:
+      env:
+        P03_NODE: host-b1
+      binds:
+        - configs/hosts/host-b1.conf:/p03/host.conf:ro
+    host-b2:
+      env:
+        P03_NODE: host-b2
+      binds:
+        - configs/hosts/host-b2.conf:/p03/host.conf:ro
+  links:
+    - endpoints: ["spine1:eth1", "leaf1:eth1"]
+    - endpoints: ["spine1:eth2", "leaf2:eth1"]
+    - endpoints: ["spine2:eth1", "leaf1:eth2"]
+    - endpoints: ["spine2:eth2", "leaf2:eth2"]
+    - endpoints: ["leaf1:eth3", "host-a1:eth1"]
+    - endpoints: ["leaf2:eth3", "host-a2:eth1"]
+    - endpoints: ["leaf1:eth4", "host-b1:eth1"]
+    - endpoints: ["leaf2:eth4", "host-b2:eth1"]

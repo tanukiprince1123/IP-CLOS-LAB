@@ -1,0 +1,28 @@
+schema_version: 1
+lab_name: resilient-fabric-lab
+routers:
+  spine1: {loopback: 10.255.0.1, asn: 65000}
+  spine2: {loopback: 10.255.0.2, asn: 65000}
+  leaf1: {loopback: 10.255.0.11, asn: 65001}
+  leaf2: {loopback: 10.255.0.12, asn: 65002}
+links:
+  - [[spine1, eth1, 10.0.0.0], [leaf1, eth1, 10.0.0.1]]
+  - [[spine1, eth2, 10.0.0.2], [leaf2, eth1, 10.0.0.3]]
+  - [[spine2, eth1, 10.0.0.4], [leaf1, eth2, 10.0.0.5]]
+  - [[spine2, eth2, 10.0.0.6], [leaf2, eth2, 10.0.0.7]]
+fabric_mtu: 1600
+tenants:
+  A:
+    vni: 10010
+    rd_suffix: 10
+    rt: '65000:10010'
+    bridge: br10
+    access: eth3
+    hosts: {host-a1: 192.168.10.11, host-a2: 192.168.10.12}
+  B:
+    vni: 10020
+    rd_suffix: 20
+    rt: '65000:10020'
+    bridge: br20
+    access: eth4
+    hosts: {host-b1: 192.168.20.11, host-b2: 192.168.20.12}

@@ -1,0 +1,20 @@
+name: resilient-fabric-p01
+mgmt:
+  network: resilient-fabric-p01-mgmt
+  ipv4-subnet: 172.20.20.0/24
+  ipv6-subnet: fd00:acf8:1::/64
+topology:
+  defaults:
+    kind: linux
+    image: quay.io/frrouting/frr@sha256:9aeb1c4947207a3d405674c4de06451d8b7e0d00e6f7d1f8e61e7354273efc63
+    binds:
+      - setup-network.sh:/p01/setup-network.sh:ro
+  nodes:
+    vtep1:
+      env:
+        P01_NODE: vtep1
+    vtep2:
+      env:
+        P01_NODE: vtep2
+  links:
+    - endpoints: ["vtep1:eth1", "vtep2:eth1"]

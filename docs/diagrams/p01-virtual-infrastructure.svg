@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 715" width="800" height="715" role="img" aria-labelledby="title desc">
+<title id="title">Virtual Network Infrastructure</title><desc id="desc">WindowsのWSL2上のUbuntuでDockerを利用し、Containerlabが2ノードラボを管理する。</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#526880"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1754a6"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#146149"/></marker><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#623ca2"/></marker></defs>
+<rect x="0" y="0" width="800" height="715" rx="18" fill="#f1f5fb"/>
+<rect x="0" y="0" width="800" height="123" rx="18" fill="#14284c"/>
+<rect x="0" y="106" width="800" height="17" rx="0" fill="#14284c"/>
+<text x="26" y="27" fill="#adcfff" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="start">RESILIENT FABRIC LAB   /   P01</text>
+<text x="26" y="69" fill="#ffffff" font-family="system-ui, sans-serif" font-size="34" font-weight="700" text-anchor="start">Virtual Network Infrastructure</text>
+<text x="26" y="100" fill="#dceaff" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">2ノードPoC  /  静的遠隔FDBでVXLAN転送</text>
+<rect x="25" y="142" width="750" height="545" rx="13" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="39" y="168" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">Windows</text>
+<rect x="42" y="182" width="716" height="489" rx="13" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="56" y="208" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">WSL2</text>
+<rect x="59" y="222" width="682" height="433" rx="13" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="73" y="248" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">Ubuntu</text>
+<rect x="76" y="353" width="648" height="285" rx="13" fill="#ffffff" stroke="#1754a6"/>
+<text x="90" y="379" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">Docker · 2ノードPoC</text>
+<rect x="235" y="267" width="330" height="55" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="244" y="277" width="4" height="35" rx="2" fill="#17666b"/>
+<text x="400.0" y="293" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Containerlab</text>
+<text x="400.0" y="316" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Dockerラボを構築・管理</text>
+<line x1="400" y1="323" x2="400" y2="352" stroke="#17666b" stroke-width="2.7" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<rect x="93" y="395" width="296" height="158" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="109" y="424" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">vtep1 · FRR/Linux</text>
+<text x="109" y="448" fill="#172b46" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="start">Network Namespace</text>
+<text x="109" y="476" fill="#172b46" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">endpoint → veth → Bridge</text>
+<text x="109" y="504" fill="#172b46" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">br-p01 → VXLAN Device vx-p01</text>
+<text x="109" y="530" fill="#1754a6" font-family="system-ui, sans-serif" font-size="16" font-weight="600" text-anchor="start">静的遠隔FDB → 対向VTEP</text>
+<rect x="411" y="395" width="296" height="158" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="427" y="424" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">vtep2 · FRR/Linux</text>
+<text x="427" y="448" fill="#172b46" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="start">Network Namespace</text>
+<text x="427" y="476" fill="#172b46" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">endpoint → veth → Bridge</text>
+<text x="427" y="504" fill="#172b46" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">br-p01 → VXLAN Device vx-p01</text>
+<text x="427" y="530" fill="#1754a6" font-family="system-ui, sans-serif" font-size="16" font-weight="600" text-anchor="start">静的遠隔FDB → 対向VTEP</text>
+<line x1="241" y1="553" x2="241" y2="581" stroke="#526880" stroke-width="2.7"/>
+<line x1="559" y1="553" x2="559" y2="581" stroke="#526880" stroke-width="2.7"/>
+<line x1="241" y1="581" x2="559" y2="581" stroke="#526880" stroke-width="2.7" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="400" y="610" fill="#172b46" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">VXLAN Tunnel・双方向転送</text>
+</svg>

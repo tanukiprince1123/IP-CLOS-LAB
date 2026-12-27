@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 813" width="800" height="813" role="img" aria-labelledby="title desc">
+<title id="title">EVPN / VXLAN Overlay</title><desc id="desc">非VTEP Spineを介するMP-BGP EVPNと、Leaf間を通るVXLANデータ転送。</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#526880"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1754a6"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#146149"/></marker><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#623ca2"/></marker></defs>
+<rect x="0" y="0" width="800" height="813" rx="18" fill="#f1f5fb"/>
+<rect x="0" y="0" width="800" height="123" rx="18" fill="#14284c"/>
+<rect x="0" y="106" width="800" height="17" rx="0" fill="#14284c"/>
+<text x="26" y="27" fill="#adcfff" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="start">RESILIENT FABRIC LAB   /   P03</text>
+<text x="26" y="69" fill="#ffffff" font-family="system-ui, sans-serif" font-size="34" font-weight="700" text-anchor="start">EVPN / VXLAN Overlay</text>
+<text x="26" y="100" fill="#dceaff" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">P03の6ノード構成  /  Tenant A・VNI 10010</text>
+<rect x="25" y="146" width="750" height="272" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="41" y="175" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">CONTROL PLANE  /  MP-BGP EVPN</text>
+<rect x="43" y="195" width="205" height="67" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="52" y="205" width="4" height="47" rx="2" fill="#1754a6"/>
+<text x="145.5" y="221" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf1 VTEP</text>
+<text x="145.5" y="244" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">10.255.0.11</text>
+<rect x="297" y="195" width="205" height="67" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="306" y="205" width="4" height="47" rx="2" fill="#1754a6"/>
+<text x="399.5" y="221" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">spine1 / spine2</text>
+<text x="399.5" y="244" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">非VTEP・経路中継</text>
+<rect x="551" y="195" width="205" height="67" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="560" y="205" width="4" height="47" rx="2" fill="#1754a6"/>
+<text x="653.5" y="221" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf2 VTEP</text>
+<text x="653.5" y="244" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">10.255.0.12</text>
+<line x1="248" y1="228" x2="295" y2="228" stroke="#1754a6" stroke-width="2.7" stroke-dasharray="7 5" marker-end="url(#b)" marker-start="url(#b)"/>
+<line x1="502" y1="228" x2="549" y2="228" stroke="#1754a6" stroke-width="2.7" stroke-dasharray="7 5" marker-end="url(#b)" marker-start="url(#b)"/>
+<text x="43" y="298" fill="#1754a6" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">Host MAC学習 → zebra → bgpd → Type 2を広告</text>
+<text x="43" y="332" fill="#172b46" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">Type 2：MACと元VTEP Next Hopを保持し、遠隔FDBに反映</text>
+<text x="43" y="367" fill="#172b46" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">Type 3：IMETで遠隔VTEPを学習し、HERの複製先に使用</text>
+<text x="43" y="395" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="start">対向方向も同じ処理</text>
+<rect x="25" y="441" width="750" height="316" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="41" y="470" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">DATA PLANE  /  Host A1 → Host A2 の転送例</text>
+<rect x="43" y="500" width="205" height="72" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="52" y="510" width="4" height="52" rx="2" fill="#1754a6"/>
+<text x="145.5" y="526" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf1</text>
+<text x="145.5" y="549" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Host → Bridge → VXLAN</text>
+<rect x="297" y="500" width="205" height="72" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="306" y="510" width="4" height="52" rx="2" fill="#17666b"/>
+<text x="399.5" y="526" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">IP Underlay</text>
+<text x="399.5" y="549" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">VXLAN / UDP 4789</text>
+<rect x="551" y="500" width="205" height="72" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="560" y="510" width="4" height="52" rx="2" fill="#1754a6"/>
+<text x="653.5" y="526" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">leaf2</text>
+<text x="653.5" y="549" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">VXLAN → Bridge → Host</text>
+<line x1="248" y1="536" x2="295" y2="536" stroke="#526880" stroke-width="2.7" marker-end="url(#a)"/>
+<line x1="502" y1="536" x2="549" y2="536" stroke="#526880" stroke-width="2.7" marker-end="url(#a)"/>
+<text x="145" y="605" fill="#172b46" font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="middle">カプセル化</text>
+<text x="400" y="605" fill="#172b46" font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="middle">VNI 10010</text>
+<text x="654" y="605" fill="#172b46" font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="middle">デカプセル化</text>
+<text x="43" y="656" fill="#172b46" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">既知ユニキャスト：宛先MAC → Bridge FDB → VXLAN FDB</text>
+<text x="43" y="696" fill="#172b46" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">BUM：HERでType 3に対応する遠隔VTEPへ複製</text>
+<text x="26" y="787" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">破線：制御  /  実線：転送  /  処理の関係を示した概念図</text>
+</svg>

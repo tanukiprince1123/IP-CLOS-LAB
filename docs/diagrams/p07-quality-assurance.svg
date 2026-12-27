@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 697" width="800" height="697" role="img" aria-labelledby="title desc">
+<title id="title">Software Quality Assurance</title><desc id="desc">FixtureとMockを使う単体検査と実機統合試験の役割を示す。</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#526880"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1754a6"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#146149"/></marker><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#623ca2"/></marker></defs>
+<rect x="0" y="0" width="800" height="697" rx="18" fill="#f1f5fb"/>
+<rect x="0" y="0" width="800" height="123" rx="18" fill="#14284c"/>
+<rect x="0" y="106" width="800" height="17" rx="0" fill="#14284c"/>
+<text x="26" y="27" fill="#adcfff" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="start">RESILIENT FABRIC LAB   /   P07</text>
+<text x="26" y="69" fill="#ffffff" font-family="system-ui, sans-serif" font-size="34" font-weight="700" text-anchor="start">Software Quality Assurance</text>
+<text x="26" y="100" fill="#dceaff" font-family="system-ui, sans-serif" font-size="17" font-weight="400" text-anchor="start">pytest・Ruff・GitHub Actions   /   実機に依存しない回帰検査</text>
+<rect x="25" y="145" width="750" height="223" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="41" y="174" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">ローカル検査   /   Python 3.12.3</text>
+<rect x="42" y="204" width="212" height="62" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="51" y="214" width="4" height="42" rx="2" fill="#17666b"/>
+<text x="148.0" y="230" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">pytest</text>
+<text x="148.0" y="253" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">基本22 → 収集44</text>
+<line x1="254" y1="235" x2="289" y2="235" stroke="#526880" stroke-width="2.7" marker-end="url(#a)"/>
+<rect x="292" y="204" width="212" height="62" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="301" y="214" width="4" height="42" rx="2" fill="#17666b"/>
+<text x="398.0" y="230" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Fixture / Mock</text>
+<text x="398.0" y="253" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">実測抽出＋合成異常</text>
+<line x1="504" y1="235" x2="539" y2="235" stroke="#526880" stroke-width="2.7" marker-end="url(#a)"/>
+<rect x="542" y="204" width="212" height="62" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="551" y="214" width="4" height="42" rx="2" fill="#17666b"/>
+<text x="648.0" y="230" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Health Validator</text>
+<text x="648.0" y="253" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">実コマンドを遮断</text>
+<text x="42" y="305" fill="#17666b" font-family="system-ui, sans-serif" font-size="22" font-weight="700" text-anchor="start">44 / 44 合格      Ruff 違反 0件</text>
+<text x="42" y="338" fill="#445875" font-family="system-ui, sans-serif" font-size="19" font-weight="600" text-anchor="start">行 93.46%      分岐 86.42%（ローカル実測）</text>
+<rect x="25" y="393" width="750" height="193" rx="14" fill="#ffffff" stroke="#c9d6e8"/>
+<text x="41" y="422" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="start">CI   /   GitHub Actions</text>
+<rect x="42" y="446" width="235" height="62" rx="12" fill="#ffffff" stroke="#c9d6e8"/>
+<rect x="51" y="456" width="4" height="42" rx="2" fill="#1754a6"/>
+<text x="159.5" y="472" fill="#172b46" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Push / Pull Request</text>
+<text x="159.5" y="495" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">featureとmainのPush</text>
+<line x1="277" y1="477" x2="312" y2="477" stroke="#526880" stroke-width="2.7" marker-end="url(#a)"/>
+<rect x="312" y="446" width="445" height="62" rx="12" fill="#1754a6"/>
+<rect x="321" y="456" width="4" height="42" rx="2" fill="#ffffff"/>
+<text x="534.5" y="472" fill="#ffffff" font-family="system-ui, sans-serif" font-size="19" font-weight="700" text-anchor="middle">Ruff → pytest → 行カバレッジ</text>
+<text x="534.5" y="495" fill="#edf5ff" font-family="system-ui, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Python・依存・Actions SHAを固定</text>
+<text x="42" y="549" fill="#172b46" font-family="system-ui, sans-serif" font-size="17" font-weight="700" text-anchor="start">実測   feature Push・PR・main PushのCI成功。行 93.46%</text>
+<text x="26" y="625" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">実機検証   /   IT01〜15は別工程。CIはラボを起動しない</text>
+<text x="26" y="653" fill="#445875" font-family="system-ui, sans-serif" font-size="15" font-weight="600" text-anchor="start">開発正本：P08ローカル回帰・Push / PR / main CI成功</text>
+</svg>
